@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:59+08:00",
+ "updatedAt": "2026-12-21T03:43+08:00",
  "window": "2026/12 – 2027/04",
  "count": 54,
  "failed": [
@@ -1249,7 +1249,7 @@
    "trainStart": "2027-03-08",
    "trainEnd": "2027-07-01",
    "url": "https://its.taiwanjobs.gov.tw/Course/Detail?ID=167150",
-   "error": "<urlopen error [Errno 101] Network is unreachable>",
+   "error": "HTTP Error 504: Gateway Timeout",
    "detailUpdatedAt": "2026-12-09T13:33+08:00",
    "quota": 22,
    "enrolled": 0,
@@ -1297,7 +1297,7 @@
    "trainStart": "2027-03-28",
    "trainEnd": "2027-07-11",
    "url": "https://ojt.wda.gov.tw/ClassSearch/Detail?PlanType=2&OCID=174693",
-   "error": "<urlopen error timed out>",
+   "error": "HTTP Error 504: Gateway Timeout",
    "detailUpdatedAt": "2026-12-09T13:33+08:00",
    "quota": 24,
    "enrolled": 0,
