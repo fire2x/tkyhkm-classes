@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-28T20:56+08:00",
+ "updatedAt": "2026-12-29T08:24+08:00",
  "window": "2026/12 – 2027/04",
- "count": 49,
+ "count": 50,
  "failed": [
   "AI輔助室內裝修設計養成(宜蘭) 第01期",
   "升降機裝修(泰山) 第01期",
@@ -15,6 +15,7 @@
   "智動化與機器人(五股) 第01期",
   "造園景觀園藝栽培與施作(宜蘭) 第01期",
   "ESG智慧製造CNC(泰山) 第01期",
+  "室內裝修施工實務(花蓮) 第01期",
   "室內配線(假日班)(花蓮)第01期",
   "水電(花蓮) 第01期",
   "氣壓自動控制(五股)第01期",
@@ -341,6 +342,30 @@
    "time": "日間(上午或下午)",
    "contact": "泰山職訓場-廖小姐",
    "phone": "02-2901-8274分機 2523"
+  },
+  {
+   "id": "ef40a90b-3358-4359-a3e0-6a3d7d63137c",
+   "code": "166886",
+   "source": "職前",
+   "plan": "職前訓練",
+   "name": "室內裝修施工實務(花蓮) 第01期",
+   "category": "室內設計師",
+   "location": "花蓮縣花蓮市(970024)花蓮縣花蓮市華西路123號",
+   "city": "花蓮縣",
+   "regStart": "2026-10-29",
+   "regEnd": "2027-01-07",
+   "trainStart": "2027-02-15",
+   "trainEnd": "2027-08-06",
+   "url": "https://its.taiwanjobs.gov.tw/Course/Detail?ID=166886",
+   "error": "skipped after repeated failures this run",
+   "detailUpdatedAt": null,
+   "quota": null,
+   "enrolled": null,
+   "hours": null,
+   "exam": null,
+   "time": null,
+   "contact": null,
+   "phone": null
   },
   {
    "id": "c286b57a-32d5-4860-834a-cb982b23f441",
